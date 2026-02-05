@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Charan D E - Resume</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+.header {
+    text-align: center;
+    border-bottom: 2px solid #38bdf8;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    color: #2c3e50;
+    font-size: 2.5em;
+    margin-bottom: 5px;
+}
+
+.header h2 {
+    color: #38bdf8;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.contact-info {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.contact-item {
+    color: #555;
+    font-size: 0.9em;
+}
+
+.section {
+    margin-bottom: 25px;
+}
+
+.section-title {
+    color: #38bdf8;
+    font-size: 1.4em;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+.resume-item {
+    margin-bottom: 20px;
+}
+
+.resume-item h3 {
+    color: #2c3e50;
+    font-size: 1.1em;
+    margin-bottom: 5px;
+}
+
+.resume-item h4 {
+    color: #7f8c8d;
+    font-size: 1em;
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+.resume-item p {
+    margin-bottom: 10px;
+}
+
+.resume-item ul {
+    padding-left: 20px;
+    margin-bottom: 10px;
+}
+
+.resume-item li {
+    margin-bottom: 5px;
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.skill-category {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 3px solid #38bdf8;
+}
+
+.skill-category h4 {
+    color: #38bdf8;
+    margin-bottom: 8px;
+}
+
+.skill-category p {
+    color: #555;
+}
+
+.print-button {
+    display: block;
+    width: 200px;
+    margin: 30px auto;
+    padding: 12px 20px;
+    background: #38bdf8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+}
+
+.print-button:hover {
+    background: #0ea5e9;
+}
+
+@media print {
+    body {
+        padding: 0;
+        background: white;
+    }
+    
+    .container {
+        box-shadow: none;
+        padding: 30px;
+    }
+    
+    .print-button {
+        display: none;
+    }
+}
+</style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Charan D E</h1>
+            <h2>Software Developer</h2>
+            <div class="contact-info">
+                <div class="contact-item">📧 cherrcharan5966@gmail.com</div>
+                <div class="contact-item">📱 +91-6360371574</div>
+                <div class="contact-item">🔗 linkedin.com/in/charan-d-e-b2aaa0353</div>
+                <div class="contact-item">🌐 github.com/cherrycharan5966</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Summary</h2>
+            <p>Computer Science graduate with expertise in Java, JavaScript, and full-stack development. Passionate about creating efficient, scalable software solutions with strong problem-solving abilities and experience in agile environments.</p>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Education</h2>
+            <div class="resume-item">
+                <h3>B.E. Computer Science</h3>
+                <h4>Graduation Year: 2026 | CGPA: 8.5</h4>
+                <p>Relevant Coursework: Data Structures, Algorithms, Database Systems, Software Engineering</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Experience</h2>
+            <div class="resume-item">
+                <h3>EPC Coordinator | College</h3>
+                <h4>Current Role</h4>
+                <ul>
+                    <li>Trained 50+ students in programming and software development</li>
+                    <li>Coordinated educational programs and technical workshops</li>
+                    <li>Mentored students in project development and career guidance</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h4>Languages</h4>
+                    <p>Java, JavaScript, Python, SQL, C++</p>
+                </div>
+                <div class="skill-category">
+                    <h4>Frameworks & Libraries</h4>
+                    <p>Spring Boot, React.js, Node.js, Express.js</p>
+                </div>
+                <div class="skill-category">
+                    <h4>Databases</h4>
+                    <p>MySQL, MongoDB, PostgreSQL</p>
+                </div>
+                <div class="skill-category">
+                    <h4>Tools & Technologies</h4>
+                    <p>Git, Docker, AWS, RESTful APIs, HTML5, CSS3</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Projects</h2>
+            <div class="resume-item">
+                <h3>Garbage Management System</h3>
+                <h4>Java, MySQL, Swing | 2024</h4>
+                <p>Developed a desktop application for efficient waste collection monitoring with real-time tracking features.</p>
+            </div>
+            <div class="resume-item">
+                <h3>Digital Forensic System</h3>
+                <h4>Python, OpenCV, Image Processing | 2024</h4>
+                <p>Created an image forensic analysis system with tamper detection algorithms.</p>
+            </div>
+            <div class="resume-item">
+                <h3>Promotion Decider System</h3>
+                <h4>MongoDB, Node.js, Express.js | 2023</h4>
+                <p>Designed a decision-making system for employee promotions with performance evaluation metrics.</p>
+            </div>
+        </div>
+
+        
+        <a href="#" class="print-button" onclick="window.print()">Print/Save as PDF</a>
+    </div>
+</body>
+</html>
